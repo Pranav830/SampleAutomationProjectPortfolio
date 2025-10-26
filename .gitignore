@@ -1,0 +1,5 @@
+.idea/
+*.iml
+/target/
+extent-report.html
+/screenshots/
